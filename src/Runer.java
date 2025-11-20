@@ -7,6 +7,8 @@ public class Runer {
         int x = 0;
         int  y = 12;
 
-        System.out.println(x+y/3+12-x+y*12);
+        System.out.println(x+y/3+12-x+y*12/12+y+15*y+x+1);
+
+        System.out.println("goodbye");
     }
 }
