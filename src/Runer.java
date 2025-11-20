@@ -3,5 +3,10 @@ public class Runer {
         System.out.println("hello");
 
         System.out.println(Math.random());
+
+        int x = 0;
+        int  y = 12;
+
+        System.out.println(x+y/3+12-x+y*12);
     }
 }
